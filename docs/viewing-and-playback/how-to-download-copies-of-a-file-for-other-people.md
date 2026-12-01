@@ -1,6 +1,6 @@
 ---
 title: "How to download copies of a file for other people"
-sidebar_position: 3
+sidebar_position: 8
 slug: /viewing-and-playback/how-to-download-copies-of-a-file-for-other-people
 description: "File and project admins can download copies of a file watermarked with other people's names."
 ---
