@@ -14,6 +14,8 @@ When it is on, file admins and project admins in your organization's projects ca
 
 **Step 3:** Under 'Download Copies For Others', choose 'On' or 'Off'.
 
+**Forensic marks:** under it, 'Forensic Marks On Copies For Others' (also 'Off' to start) adds invisible marks unique to each copy, so 'Trace a Leaked Photo' can name the person a copy was made for and the admin who downloaded it. Making the copies takes a little longer when it is on.
+
 To make copies, see ['How to download copies of a file for other people'](/viewing-and-playback/how-to-download-copies-of-a-file-for-other-people).
 
 **Note:** Your site admins get an email when the setting changes.
