@@ -23,6 +23,12 @@ One safe share link can open a whole project folder. Viewers confirm their email
 
 Subfolders are included. Files you move out of the folder or delete leave the link right away.
 
+## Send a link that opens on one file
+
+To point someone at one file in a shared folder, click that file's Share icon. 'Who can open this file?' starts on **Shared folder: opens the folder at this file**. Click 'Copy Link to This File' and send the link.
+
+It is the same folder link, with the same expiry and viewer limit. It opens on the file you chose, and your viewers can open the folder's other files too. To share only that file, choose another option in 'Who can open this file?'.
+
 ## What your viewers see
 
 On a computer the first file opens with the list of files beside it. Choosing a file closes the list; the folder tab at the left edge opens it again. On a phone the list comes first. 'Next file' appears at the end of each file, and a check mark shows the files already opened.
