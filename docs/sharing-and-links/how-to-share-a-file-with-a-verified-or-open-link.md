@@ -12,7 +12,7 @@ A safe share or an Open link lets people read a document in Embershot's secure v
 
 **Who can create links:** Pro accounts, and Project Admins with Lite accounts in a paid project. Enterprise organizations have links turned off unless their organization asks for them; contact [support@embershot.com](mailto:support@embershot.com).
 
-*Notes: This link is for one document. To share many, see ['How to share a whole folder with one link'](/sharing-and-links/how-to-share-a-folder-with-one-link). Videos and audio cannot be shared with a link yet.*
+*Notes: This link is for one document. To share many, see ['How to share a whole folder with one link'](/sharing-and-links/how-to-share-a-folder-with-one-link). If the document is in a folder that already has a safe share link, the window starts on that link; choose 'Safe share of this file only' to share just the document. Videos and audio cannot be shared with a link yet.*
 
 ## Create a link
 
