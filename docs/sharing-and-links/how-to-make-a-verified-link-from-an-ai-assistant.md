@@ -3,11 +3,21 @@ id: how-to-make-a-verified-link-from-an-ai-assistant
 title: "How to make a share link from an AI assistant"
 sidebar_position: 6.4
 slug: /sharing-and-links/how-to-make-a-verified-link-from-an-ai-assistant
-description: "Connect your Embershot account to an AI assistant such as Claude, then ask it to turn a PDF into an Embershot share link, tell you who opened it, and turn the link off or delete the file."
+description: "Connect your Embershot account to an AI assistant such as ChatGPT or Claude, then ask it to turn a PDF into an Embershot share link, tell you who opened it, and turn the link off or delete the file."
 ---
-Connect your Embershot account to an AI assistant, such as Claude, and you can ask it to turn a PDF into an Embershot share link. Each reader confirms their email with a one-time code, reads a copy watermarked with it, and can't download or print it. You can also ask the assistant who opened the link, turn the link off or delete the file. Available with Pro and Enterprise accounts.
+Connect your Embershot account to an AI assistant, such as ChatGPT or Claude, and you can ask it to turn a PDF into an Embershot share link. Each reader confirms their email with a one-time code, reads a copy watermarked with it, and can't download or print it. You can also ask the assistant who opened the link, turn the link off or delete the file. Available with Pro and Enterprise accounts.
 
 ## Connect your assistant (once)
+
+### In ChatGPT
+
+**Step 1:** Open [Embershot in ChatGPT's plugin directory](https://chatgpt.com/plugins/plugin_asdk_app_6afebf5ddcd88191afd963847940fe6d) and click 'Connect'. You can also search for "Embershot" under 'Plugins' in ChatGPT.
+
+**Step 2:** ChatGPT opens an Embershot page. Sign in to Embershot if asked.
+
+**Step 3:** Check that the page names ChatGPT, then click 'Allow'.
+
+### In Claude or another assistant
 
 **Step 1:** In your assistant's settings, add a connector (some assistants call it a custom connector or an MCP server) with this address:
 
@@ -35,11 +45,15 @@ In Claude Code, run `claude mcp add --transport http embershot https://embershot
 
 An assistant that works with the files on your computer, such as Claude Code, uploads the file itself, so you skip step 2.
 
+In ChatGPT, you can also attach the PDF to your message and ask: "Turn the attached PDF into an Embershot share link." The link comes back in the answer, so you skip steps 2 and 3.
+
 ### If no upload box appears
 
 Some assistants can't show the upload box. The assistant gives you an upload link instead. Open it, click 'Choose File', pick the file and click 'Upload', then go back to the assistant and tell it the file is uploaded. It answers with the link.
 
 ![](/img/help/ai-assistant-upload-a-pdf.png)
+
+In ChatGPT, attach the PDF to your message instead.
 
 ## Choose who can open it
 
@@ -81,7 +95,7 @@ The assistant is signed out of your Embershot account straight away. The links i
 * The upload box and the upload page send the file from your browser straight to your Embershot account, not through the assistant.
 * A PDF has one link. Asking again for the same PDF gives you the same link.
 * The assistant sees the PDFs and links it made and the ones your Embershot add-ins for Outlook, Gmail and iPhone made, and who opened them. It doesn't see the other files in your account.
-* Use the address exactly as shown above, without "www".
+* If you connect with the address, use it exactly as shown above, without "www".
 * Removing Embershot from your assistant's connectors stops the assistant from using your account, but it can stay signed in on Embershot's side. To be sure it is signed out, disconnect it in 'Connected Apps' as well.
 * Changing your Embershot password or resetting two-step sign-in ends every connection at once; connect again afterwards.
 * If the page says 'Embershot Pro needed', the account you signed in with is a Lite account. If it says links are off for your organization, ask your Embershot administrator or write to [support@embershot.com](mailto:support@embershot.com).
